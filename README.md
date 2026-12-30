@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://representation-learning.github.io/nebula/">Project website</a> ·
-  <a href="https://huggingface.co/jquenum/nebula">Hugging Face</a> ·
+  <a href="https://huggingface.co/representation-learning/nebula">Hugging Face</a> ·
   <a href="DATA.md">Dataset notes</a> ·
   <a href="#citation">Citation</a>
 </p>

@@ -1,4 +1,4 @@
-<h1 align="center">NEBULA: A Spherical Representation for Panoramic Depth Estimation</h1>
+<h3 align="center">NEBULA: A Spherical Representation for Panoramic Depth Estimation</h3>
 
 <p align="center">
   <a href="https://jquenum.github.io/">Jerome Quenum</a> ·
@@ -7,11 +7,16 @@
   Nebius, Inc.
 </p>
 
+<p align="center">
+  <a href="https://representation-learning.github.io/nebula/">Project website</a> ·
+  <a href="https://huggingface.co/jquenum/nebula">Hugging Face</a> ·
+  <a href="DATA.md">Dataset notes</a> ·
+  <a href="#citation">Citation</a>
+</p>
+
 ![NEBULA samples a panorama on a sphere and predicts metric depth](assets/teaser.png)
 
 How far away is each point in a 360° image? NEBULA samples a single panorama at **131,072 directions** on a Fibonacci sphere. Its encoder and decoder process spherical neighborhoods directly. The model estimates depth in meters and supports two forms of predictive uncertainty.
-
-[Project website](https://representation-learning.github.io/nebula/) · [Hugging Face](https://huggingface.co/jquenum/nebula) · [Dataset notes](DATA.md) · [Citation](#citation)
 
 ## Results
 

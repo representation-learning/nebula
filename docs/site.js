@@ -32,7 +32,7 @@ function render(id){
  const grid=$('#'+id+'grid'),toggle=$('#'+id+'more');
  const total=catalog[page+'-'+groups[0]].length;
  toggle.hidden=total<=3;
- toggle.textContent=expanded[id]?'Show first 3 scenes':'Show all '+total+' scenes';
+ toggle.textContent=expanded[id]?'Show first 3 scenes':'Show more scenes';
  toggle.setAttribute('aria-expanded',String(expanded[id]));
  const row=labels.map((s,i)=>'<th scope="col">'+s+'</th>').join('');
  let html='<table class="matrix '+(labels===compare?'models':'')+'"><thead><tr>'+row+'</tr></thead>';

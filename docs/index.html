@@ -8,7 +8,7 @@
 <h1><span>NEBULA</span><b>:</b> A Spherical Representation for Panoramic Depth Estimation</h1>
 <div class="names"><a href="https://jquenum.github.io/">Jerome Quenum</a><a href="https://deigen.net">David Eigen</a><a href="https://www.linkedin.com/in/michaelgormish">Michael Gormish</a></div>
 <div class="org">Nebius, Inc.</div>
-<div class="links"><a href="https://github.com/representation-learning/nebula">GitHub</a><a href="https://huggingface.co/representation-learning/nebula">Hugging Face</a><a href="#examples">Explore predictions ↓</a></div>
+<div class="links"><a href="https://arxiv.org/abs/2612.47882">arXiv</a><a href="https://github.com/representation-learning/nebula">GitHub</a><a href="https://huggingface.co/representation-learning/nebula">Hugging Face</a><a href="#examples">Explore predictions ↓</a></div>
 </div>
 <figure class="teaser"><img src="assets/teaser.png" width="1920" height="285" alt="From a rectangular RGB panorama through a Fibonacci sphere to a panoramic depth map">
 <figcaption>NEBULA estimates depth at 131,072 points on a sphere from a single panorama.</figcaption></figure>
@@ -30,8 +30,12 @@
 <p>On 373 Stanford test panoramas, masked RGB pretraining followed by depth training and semantic fine-tuning achieves <strong>47.14% mean IoU</strong> on the sphere. Random initialization yields 43.61%, and depth initialization alone yields 43.95%.</p>
 <div class="rows"><button id="segmore" aria-controls="seggrid" hidden></button></div>
  <div class="sheet" tabindex="0" role="region" aria-label="seg comparison grid" id="seggrid"></div><p class="note" aria-live="polite" id="segnote"></p><img class="legend" src="assets/legend.png" alt="Color legend for semantic classes"></section>
-<section id="data"><div class="kicker">Data access</div><h2>Dataset sources and splits</h2><p>The guides describe the dataset splits and preparation used in the paper. Source data are available from the providers under their respective terms.</p><div class="datasets"><article><h3>Stanford 2D-3D-S</h3><p>Use areas 1–4 for training, 6 for validation, and 5a and 5b for testing.</p><a href="https://cvgl.stanford.edu/resources.html">Dataset access ↗</a><a href="github-data.html#stanford">Preparation guide</a><a href="hf-data.html#stanford">Dataset notes</a></article><article><h3>Matterport3D</h3><p>We use 360MonoDepth’s aligned RGB panoramas and rendered depth maps.</p><a href="https://niessner.github.io/Matterport/">Dataset access ↗</a><a href="github-data.html#matterport">Preparation guide</a><a href="hf-data.html#matterport">Dataset notes</a></article><article><h3>Structured3D</h3><p>Keep lighting variants together within each scene and furnishing configuration.</p><a href="https://structured3d-dataset.org/">Dataset access ↗</a><a href="github-data.html#s3d">Preparation guide</a><a href="hf-data.html#s3d">Dataset notes</a></article></div></section><section class="narrow" id="citation"><button id="copy">Copy BibTeX</button><h2>Citation</h2><pre>@unpublished{quenum_nebula,
-  title = {{NEBULA}: A Spherical Representation for Panoramic Depth Estimation},
-  author = {Quenum, Jerome and Eigen, David and Gormish, Michael},
-  note = {Manuscript}
+<section id="data"><div class="kicker">Data access</div><h2>Dataset sources and splits</h2><p>The guides describe the dataset splits and preparation used in the paper. Source data are available from the providers under their respective terms.</p><div class="datasets"><article><h3>Stanford 2D-3D-S</h3><p>Use areas 1–4 for training, 6 for validation, and 5a and 5b for testing.</p><a href="https://cvgl.stanford.edu/resources.html">Dataset access ↗</a><a href="github-data.html#stanford">Preparation guide</a><a href="hf-data.html#stanford">Dataset notes</a></article><article><h3>Matterport3D</h3><p>We use 360MonoDepth’s aligned RGB panoramas and rendered depth maps.</p><a href="https://niessner.github.io/Matterport/">Dataset access ↗</a><a href="github-data.html#matterport">Preparation guide</a><a href="hf-data.html#matterport">Dataset notes</a></article><article><h3>Structured3D</h3><p>Keep lighting variants together within each scene and furnishing configuration.</p><a href="https://structured3d-dataset.org/">Dataset access ↗</a><a href="github-data.html#s3d">Preparation guide</a><a href="hf-data.html#s3d">Dataset notes</a></article></div></section><section class="narrow" id="citation"><button id="copy">Copy BibTeX</button><h2>Citation</h2><pre>@misc{quenum2026nebulasphericalrepresentationpanoramic,
+      title={NEBULA: A Spherical Representation for Panoramic Depth Estimation}, 
+      author={Jerome Quenum and David Eigen and Michael Gormish},
+      year={2026},
+      eprint={2612.47882},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.47882}, 
 }</pre></section></main><footer>NEBULA <a href="#top">Back to top ↑</a></footer></body></html>

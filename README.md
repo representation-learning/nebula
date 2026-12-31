@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.47882">arXiv</a> ·
   <a href="https://representation-learning.github.io/nebula/">Project website</a> ·
   <a href="https://huggingface.co/representation-learning/nebula">Hugging Face</a> ·
   <a href="DATA.md">Dataset notes</a> ·
@@ -49,4 +50,14 @@ Inference code, pretrained depth checkpoints, and data preparation instructions 
 
 ## Citation
 
-The official BibTeX citation will be added here when the paper appears on arXiv.
+```bibtex
+@misc{quenum2026nebulasphericalrepresentationpanoramic,
+      title={NEBULA: A Spherical Representation for Panoramic Depth Estimation}, 
+      author={Jerome Quenum and David Eigen and Michael Gormish},
+      year={2026},
+      eprint={2612.47882},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.47882}, 
+}
+```

@@ -11,7 +11,7 @@
 <div class="links"><a href="https://arxiv.org/abs/2612.47882">arXiv</a><a href="https://github.com/representation-learning/nebula">GitHub</a><a href="https://huggingface.co/representation-learning/nebula">Hugging Face</a><a href="#examples">Explore predictions ↓</a></div>
 </div>
 <figure class="teaser"><img src="assets/teaser.png" width="1920" height="285" alt="From a rectangular RGB panorama through a Fibonacci sphere to a panoramic depth map">
-<figcaption>NEBULA estimates depth at 131,072 points on a sphere from a single panorama.</figcaption></figure>
+<figcaption>NEBULA estimates metric depth and uncertainties directly at spherical points from a single panorama.</figcaption></figure>
 <section id="abstract" class="narrow"><div class="kicker">The problem</div><h2>How far away is each point in a panorama?</h2>
 <p>Mapping a panorama to a rectangle using equirectangular projection (ERP) stretches objects near the poles. A filter that covers a small patch of wall at the equator can cover a very different area on the ceiling. NEBULA samples the panorama at 131,072 nearly evenly spaced points on a sphere, then estimates depth in meters, aleatoric uncertainty, and epistemic uncertainty at those same points.</p>
 <p>At each point, a <em>slot convolution</em> groups nearby features by their position in a local stencil. The encoder pools these neighborhoods into a coarser sphere. A transformer shares information across the scene before the decoder restores detail using features from the encoder.</p>

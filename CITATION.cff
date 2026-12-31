@@ -10,7 +10,10 @@ authors:
     family-names: Gormish
 type: software
 preferred-citation:
-  type: unpublished
+  type: article
+  journal: "arXiv preprint arXiv:2612.47882"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.47882"
   title: "NEBULA: A Spherical Representation for Panoramic Depth Estimation"
   authors:
     - given-names: Jerome

@@ -1,4 +1,4 @@
-# Dataset preparation for NEBULA
+# Datasets
 
 Obtain the source data directly through each provider. Keep licensed RGB panoramas, depth maps and derived point arrays in local storage.
 
@@ -13,5 +13,3 @@ Obtain the source data directly through each provider. Keep licensed RGB panoram
 * For Structured3D use scenes 00000–02999, 03000–03249, and 03250–03499 respectively. Include available empty, simple, and full furnishings under rawlight, coldlight, and warmlight. Depth can be shared across lighting variants within a single furnishing configuration.
 
 Decode depth to meters. Exclude invalid source depths and masked polar regions from supervision and evaluation. Keep finite targets above 0.1 m and at most 10 m. For RGB visualization, sample the panorama at every canonical point independently of depth validity.
-
-The observation counts describe the experiments. A reproducible release also needs the exact source versions, authorized split manifests, preprocessing commands, and checksums from the training pipeline.
